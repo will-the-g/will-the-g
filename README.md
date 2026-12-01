@@ -1,18 +1,35 @@
-# 💫 About Me:
-I'm currently a 4th Undergraduate at Chapman University graduating in May 2026<br>I'm studying Computer Science & Mathematics<br>I'm currently looking to specialize in Machine Learning and AI (+ agents)<br>But I have skills in Backend Dev, Data Science, general SE, and Mathematics<br>I'm very adaptable and a very quick learner.<br> Currently working on personal projects and research projects for winter 2025
+# William Gatlin
 
+AI researcher and engineer. B.S. Computer Science + B.S. Mathematics, Chapman University (2026).
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/will-gatlin-614a682b7/) 
+[ORCID](https://orcid.org/0009-0002-7470-9824) · wgatlin18@gmail.com · Open to relocation
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)  ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)  ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)  ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) 
-# 📊 GitHub Stats:
-<!---![](https://github-readme-stats.vercel.app/api?username=will-the-g&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=will-the-g&theme=dark&hide_border=false)<br/>-->
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=will-the-g&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Papers
 
----
-[![](https://visitcount.itsvg.in/api?id=will-the-g&icon=0&color=0)](https://visitcount.itsvg.in)
+| Paper | In one line | Links |
+|---|---|---|
+| **Transfer Follows Generalization** | Grokked networks transfer to new tasks (96% vs 2% for memorized); traced to specific Fourier frequencies | [Preprint](https://zenodo.org/records/24489609) · [Code](https://github.com/will-the-g/Grokking_Transfer) |
+| **What Would a Self-Aware AI Need?** | 18 principles in 5 layers defining machine self-awareness, mapped onto today's LLMs | [Preprint](https://doi.org/10.5281/zenodo.23970168) |
+| **13 co-authored papers** | AI in computational biology (7 peer-reviewed) | [ORCID](https://orcid.org/0009-0002-7470-9824) |
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Projects
+
+| Project | What it does | Links |
+|---|---|---|
+| **AlloAgent** | Biomedical agent for allosteric drug discovery: 4.4x fewer tokens, 2.6x faster | [GitHub](https://github.com/Verkhivker-Research-Group/AlloAgent) |
+| **LLM Architecture Search** | Finds efficient LLM designs for edge GPUs; custom CUDA kernels, 3-33x lower latency | |
+| **Video Search and Q&A** | Semantic search across YouTube with timestamped clips | [Live](https://yt-timestamp-finder.duckdns.org) |
+| **Agent State Framework** | Deterministic, versioned state updates for reliable LLM agents (TypeScript) | |
+| **LLM Experiments** | Custom LLMs and CUDA kernels on a self-made GPU cluster | |
+
+## Work
+
+| Role | Where | Highlight |
+|---|---|---|
+| AI Research & Operations Analyst | Internet Brands (2026 - now) | Built an automated ad system in 4 months; tags 100k+ assets at 96% F1 |
+| AI Engineer | Chapman University (2025 - 2026) | AlloAgent |
+| ML Engineer | Chapman University (2025) | HPC pipeline migration |
+
+## Skills
+
+`Python` `PyTorch` `TypeScript` `CUDA` `LangGraph` `Docker` `AWS` `SQL`
