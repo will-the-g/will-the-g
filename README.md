@@ -27,9 +27,8 @@
 
 | Project | What it is | Links |
 |:--|:--|:--|
-| **LLM Architecture Lab** | Custom LLMs and CUDA kernels on a self-made GPU cluster. Evolutionary search over 10,000+ measured designs for edge GPUs, with kernels that cut latency 3-33x. | |
+| **LLM Architecture Lab** | Custom LLMs and CUDA kernels on a self-made GPU cluster. Evolutionary search over 10,000+ measured designs for edge GPUs, with kernels that cut latency up to 33x. | Private|
 | **Agent State Framework**<br><sub>TypeScript</sub> | Agents propose explicit state updates that are validated and applied in a versioned runtime, with rollbacks, pinned goals and subagent partitions. | [![Code](https://img.shields.io/badge/Code-GitHub-181717?logo=github)](https://github.com/will-the-g/agent_framework) |
-| **Medical Form Autofill Agent**<br><sub>TypeScript</sub> | Guardrailed Playwright workflow, stress-tested with noisy input, scattered data and prompt injection. | |
 
 ## Experience
 
